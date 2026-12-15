@@ -25,6 +25,10 @@ health.
 > **SZL Holdings — governed AI you can prove.**
 > `receipts.in ≡ receipts.out` · Doctrine v11 LOCKED · Λ = Conjecture 1
 
+## Scope and data boundary
+
+This repository is the source contract for the SZL Holdings company front door, and its committed CNAME binds Pages publication to holdings.a-11-oy.com. Clinical use and data acceptance are UNKNOWN: the excerpt does not state that the repository is not a clinical tool, that no PHI is accepted, that no patient data is accepted, or that content is synthetic-only.
+
 ## What's here
 
 | File | Purpose |
@@ -60,6 +64,14 @@ health.
 
 GitHub Pages publishes this tree from `main`. Previewing the source is
 network-free:
+
+## What this is NOT
+
+- This repository does not imitate the product console, verifier, or API.
+- A Pages HTTP 200 is not Command Center health, and the source-declared product catalog is not live health.
+- A merge, a successful Pages deployment, and a public HTTP readback are separate evidence steps.
+- Kernel Hub package parity remains UNKNOWN, and proof-to-code mappings remain unverified.
+- The showcase source-projection receipt is unsigned; its hashes, privacy/owner allowlist checks, and counts are local evidence, not publication or runtime proof.
 
 ```bash
 python3 -m http.server 8000
